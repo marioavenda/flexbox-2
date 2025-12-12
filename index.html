@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+     *{box-sizing: border-box; margin: 0px;}
+        #contenedor {
+            justify-content: space-between;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            display: flex;
+            align-items: stretch;
+            flex-wrap: wrap;
+        }
+        .hijo {
+            background-color: pink;
+            border: 2px dotted red;
+        }
+        #h1 {
+            width: 100%;
+        }
+        #h2,#h3 {
+            width: 50%;
+        }
+        header {
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOs1OSCD0zRfFiUDBuU7qpowfDLTfBe73wTw&s);
+            background-size: cover;
+        }
+        nav {background-color: brown; padding: 10px; display: flex; justify-content: space-around;}
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+        nav a:active {font-weight: bold; color: green   ;}
+        #contenedor-quienes-somos {
+            display: flex;
+            border: 2px solid red;
+            justify-content: space-around;
+        }
+        #imagen-quienes-somos,#texto-quienes-somos {
+            width: 40%;
+            padding: 10px;
+        }
+        .titulo {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            text-shadow: 3px 3px 3px blue ;
+            size: 2em;
+            padding: 10px;
+            color: burlywood;
+        }
+        /*sección nuestros clientes*/
+        #contenedor-nuestros-clientes {
+            display: flex;
+            border: 2px solid blue;
+            justify-content: space-around;
+        }
+        .cliente img {
+            width: 33%;
+            border-radius: 50%;
+        }
+        .cliente {
+            box-shadow: 3px 3px 3px black;
+            width: 25%;
+            background-color: white;
+            border-radius: 5px;
+            text-align: center;
+
+        }
+        .cliente p {font-style: italic;}
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+        footer {
+            display: flex;
+            background-color: lightslategray;
+            padding: 30px;
+            justify-content: space-around;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+        footer div {
+            width: 30%;
+        }
+        footer div h2 {
+            text-align: center;
+        }
+        footer a{
+            text-decoration: none;
+            color: white;
+        }
+        #nuestros-servicios {
+            background-color: antiquewhite;
+        }
+        #contenedor-nuestros-servicios {
+            display: flex;
+            border: 2px solid green;
+            padding: 10px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .servicio {
+            width: 30%;
+            border: 2px solid blue;
+            text-align: center;
+        }
+        .servicio img {
+            width: 50%;
+        }
+ </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres BOSCO</h1>
+    </header>
+    <nav>
+        <a class="item-menu" href="#quienes-somos">Quienes Somos</a>
+        <a class="item-menu" href="#donde-estamos">Donde Estamos</a>
+        <a class="item-menu" href="#">Que Hacemos</a>
+        <a class="item-menu" href="#">Contacto</a>
+    </nav>
+        <!--SECCIÓN QUIENES SOMOS-->
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+            <p id="texto-quienes-somos">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, sapiente totam eligendi natus vel saepe amet nesciunt eveniet laboriosam dolor libero enim provident. Ut tempore officia error rerum quis fugiat.
+                Ducimus placeat iste, eligendi incidunt possimus ut ratione accusamus corporis labore magnam! Optio modi corporis rerum nesciunt sapiente voluptate veritatis laudantium quaerat. At animi doloribus consequatur beatae nulla quam et.
+                Commodi, eveniet repellat? Voluptatibus nesciunt sapiente quia incidunt aperiam labore. In nam deserunt facere doloremque deleniti doloribus voluptates laboriosam possimus eum eius vitae odit, illo modi earum nobis provident aliquam.
+                Facilis, ipsum. Quia, nam tempora? Nesciunt asperiores, quis dolorum odio ad inventore, animi saepe voluptatibus fugit, tempora quas hic magnam autem? Nihil tenetur porro magni expedita! Ratione inventore doloribus in!
+  
+            </p>
+                                <img id="imagen-quienes-somos" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwW0oqt9Seh3IodYGwH5hRJsZZn9RGu4bsQA&s" alt="">
+
+        </div>
+    </section>
+        <!--FIN DE SECCIÓN QUIENES SOMOS-->
+            <!--SECCIÓN NUESTROS CLIENTES-->
+    <section id="nuestros-clientes">
+        <h1 class="titulo">Nuestros Clientes</h1>
+
+    <div id="contenedor-nuestros-clientes">
+ <div class="cliente">
+    <img src="https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly91c2VyLWltYWdlcy5wb2RjaGFzZXIuY29tL2RmNmVjNjU4ODE1OGY2ZjcwZTgyOTQ5MWFlN2E3MTBhZjNmMmZlMzJhYWRjMWJkNjliZDg4NGYzOWFhNTJmYjUucG5n/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D" alt="cliente">
+    <p>Son los mejores y más baratos</p>
+ </div>
+  <div class="cliente">
+    <img src="https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly91c2VyLWltYWdlcy5wb2RjaGFzZXIuY29tL2RmNmVjNjU4ODE1OGY2ZjcwZTgyOTQ5MWFlN2E3MTBhZjNmMmZlMzJhYWRjMWJkNjliZDg4NGYzOWFhNTJmYjUucG5n/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D" alt="cliente">
+    <p>Son los mejores y más baratos</p>
+ </div>
+  <div class="cliente">
+    <img src="https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly91c2VyLWltYWdlcy5wb2RjaGFzZXIuY29tL2RmNmVjNjU4ODE1OGY2ZjcwZTgyOTQ5MWFlN2E3MTBhZjNmMmZlMzJhYWRjMWJkNjliZDg4NGYzOWFhNTJmYjUucG5n/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D" alt="cliente">
+    <p>Son los mejores y más baratos</p>
+ </div>
+    </div>
+    </section>
+        <!--FIN DE SECCIÓN NUESTROS CLIENTES-->
+            <!--SECCIÓN DONDE ESTAMOS-->
+    <section id="donde-estamos">
+        <h1 class="titulo">
+            Dónde estamos
+        </h1>
+        <div id="contenedor-donde-estamos">
+            <div id="texto-donde-estamos">
+            <p>
+                Estamos en Avda de los institutos S/N
+            </p>
+            <p>13600 Alcázar de San Juan</p>
+            <p>Ciudad Real ( España )</p>
+            </div>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6166.884767562152!2d-3.2244833241349276!3d39.391496571622724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765355022260!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <!--FIN DE SECCIÓN DONDE ESTAMOS-->
+    <!--SECCIÓN NUESTROS SERVICIOS-->
+<section id="nuestros-servicios">
+    <h1 class="titulo">
+        Nuestros servicios
+    </h1>
+    <div id="contenedor-nuestros-servicios">
+        <div class="servicio">
+            <p>Equilibrado de Ruedas</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        <div class="servicio">
+            <p>Cambio de Aceite</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        <div class="servicio">
+            <p>Chapa y pintura</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        <div class="servicio">
+            <p>Respuestos</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        <div class="servicio">
+            <p>Cambio de chasis</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        <div class="servicio">
+            <p>Centralitas</p>
+            <img src="https://acrtalleres.com/wp-content/uploads/2021/05/equilibrado1-300x249.jpg" alt="equilibrado de ruedas">
+        </div>
+        
+    </div>
+</section>
+    <footer>
+        <div id="redes-sociales">
+            <h2>Redes Sociales</h2>
+            <ul>
+                <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                <li><a href="http://www.twitter.com/talleresbosco">Twitter</a></li>
+                <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+            </ul>
+        </div>
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+            <a href="tel:926-457878">926-457878</a>
+            </p>
+            <p>
+            <a href="mailto:talleresbosco@gmail.com">email:talleresbosco@gmail.com</a>
+            </p>
+            <p>
+                Dirección: Avda. Los institutos s/n
+            </p>
+        </div>
+        <div>
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido está protegido por copyright y es propiedad de Talleres Bosco</p>
+        </div>
+    </footer>
+</body>
+</html>
